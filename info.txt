@@ -1,0 +1,10 @@
+Step to train data 
+
+1. create simple text of data then fix the table columns 
+2. Try to create metadata as full table else ask UI what they need based on that create metadata
+3. with the question return answer and metadata 
+
+first target market place 
+what table need to train for market place 
+second load supplier screen 
+  what table need to train for supplier screen

@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymysql
+sqlalchemy
+python-dotenv
+openai
+pinecone
+beautifulsoup4
+apscheduler
+mysql-connector-python
